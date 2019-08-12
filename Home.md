@@ -1,1 +1,1 @@
-Welcome to the zkfc_monitor wiki!
+[新图片](images/1.jpg)
